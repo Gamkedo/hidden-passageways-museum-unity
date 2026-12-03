@@ -145,7 +145,7 @@ public class GamePlayPO : PixelScreenLib
         creditsLines.Add("Music for Apartment");
 
         creditsLines.Add(":Klaim (A. Joel Lamotte):");
-        creditsLines.Add("Cosy Caves Zone");
+        creditsLines.Add("Cozy Caves Zone");
 
         creditsLines.Add(":Andreas Lathe:");
         creditsLines.Add("Lamp model in Bates Estate");
@@ -203,8 +203,8 @@ public class GamePlayPO : PixelScreenLib
         creditsLines.Add(":Sam Seltzer - Johnston:");
         creditsLines.Add("Camp photo");
 
-        creditsLines.Add(":Made in Gamkedo Club:");
-        creditsLines.Add(":Join us at Gamkedo.com:");
+        creditsLines.Add(":From a Game We Made in 2018:");
+        creditsLines.Add(":Today we are DevPods.gg:");
 
         for (int i = 0; i < creditsLines.Count; i++)
         {
@@ -584,10 +584,10 @@ public class GamePlayPO : PixelScreenLib
 
     public override void PerGameDemoModeCoinRequestDisplay()
     {
-        drawStringCentered(screenWidth / 2, screenHeight - 17, cyanCol, "Join us at Gamkedo.com!");
+        drawStringCentered(screenWidth / 2, screenHeight - 17, cyanCol, "Hidden Passageways 1 Credits");
         if (flashing)
         {
-            drawStringCentered(screenWidth / 2, screenHeight - 9, whiteCol, "Spacebar for arrow scroll");
+            drawStringCentered(screenWidth / 2, screenHeight - 9, whiteCol, "Join us at DevPods.gg");
         }
     }
 
