@@ -38,7 +38,7 @@ public class Coin : MonoBehaviour, IInteractable
 
     }
 
-    public static event Action OnCoinCollected;
+    public static event Action<GameObject> OnCoinCollected;
     public void Clear()
     {
     }
@@ -49,7 +49,6 @@ public class Coin : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        OnCoinCollected?.Invoke();
-        Destroy(gameObject);
+        OnCoinCollected?.Invoke(this.gameObject);
     }
 }

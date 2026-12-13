@@ -769,7 +769,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 1739192813}
 --- !u!33 &186779780
@@ -1080,7 +1080,7 @@ Transform:
   m_GameObject: {fileID: 186779778}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.4916267, y: 2.2510188, z: -0.3987398}
+  m_LocalPosition: {x: 2.2416267, y: 2.2510188, z: -0.3987398}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3785,7 +3785,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 242987005}
 --- !u!33 &494204341
@@ -4142,7 +4142,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 318216757}
 --- !u!33 &494637346
@@ -6118,10 +6118,10 @@ MonoBehaviour:
   m_Shape:
     rid: 5744892482401599764
   m_ShapeRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_UnmodifiedMeshVersion: 7894
-  m_Size: {x: 3.2655292, y: 0.2, z: 0.2}
+  m_UnmodifiedMeshVersion: 8719
+  m_Size: {x: 4.9013186, y: 0.2, z: 0.2}
   m_LocalCenter: {x: -1.6327646, y: 0, z: -0.08384852}
-  m_PivotRatio: {x: -1, y: 0, z: -0.8384852}
+  m_PivotRatio: {x: -0.66625524, y: 0, z: -0.8384852}
   references:
     version: 2
     RefIds:
@@ -6255,54 +6255,54 @@ MonoBehaviour:
   - m_Vertices: 0b0000000e00000012000000
   m_SharedTextures: []
   m_Positions:
-  - {x: -3.2655292, y: -0.1, z: 0.01615148}
-  - {x: 0, y: -0.1, z: 0.01615148}
-  - {x: -3.2655292, y: 0.1, z: 0.01615148}
-  - {x: 0, y: 0.1, z: 0.01615148}
-  - {x: 0, y: -0.1, z: 0.01615148}
-  - {x: 0, y: -0.1, z: -0.18384853}
-  - {x: 0, y: 0.1, z: 0.01615148}
-  - {x: 0, y: 0.1, z: -0.18384853}
-  - {x: 0, y: -0.1, z: -0.18384853}
-  - {x: -3.2655292, y: -0.1, z: -0.18384853}
-  - {x: 0, y: 0.1, z: -0.18384853}
-  - {x: -3.2655292, y: 0.1, z: -0.18384853}
-  - {x: -3.2655292, y: -0.1, z: -0.18384853}
-  - {x: -3.2655292, y: -0.1, z: 0.01615148}
-  - {x: -3.2655292, y: 0.1, z: -0.18384853}
-  - {x: -3.2655292, y: 0.1, z: 0.01615148}
-  - {x: -3.2655292, y: 0.1, z: 0.01615148}
-  - {x: 0, y: 0.1, z: 0.01615148}
-  - {x: -3.2655292, y: 0.1, z: -0.18384853}
-  - {x: 0, y: 0.1, z: -0.18384853}
-  - {x: -3.2655292, y: -0.1, z: -0.18384853}
-  - {x: 0, y: -0.1, z: -0.18384853}
-  - {x: -3.2655292, y: -0.1, z: 0.01615148}
-  - {x: 0, y: -0.1, z: 0.01615148}
+  - {x: -4.0834236, y: -0.1, z: 0.01615148}
+  - {x: 0.8178947, y: -0.1, z: 0.01615148}
+  - {x: -4.0834236, y: 0.1, z: 0.01615148}
+  - {x: 0.8178947, y: 0.1, z: 0.01615148}
+  - {x: 0.8178947, y: -0.1, z: 0.01615148}
+  - {x: 0.8178947, y: -0.1, z: -0.18384853}
+  - {x: 0.8178947, y: 0.1, z: 0.01615148}
+  - {x: 0.8178947, y: 0.1, z: -0.18384853}
+  - {x: 0.8178947, y: -0.1, z: -0.18384853}
+  - {x: -4.0834236, y: -0.1, z: -0.18384853}
+  - {x: 0.8178947, y: 0.1, z: -0.18384853}
+  - {x: -4.0834236, y: 0.1, z: -0.18384853}
+  - {x: -4.0834236, y: -0.1, z: -0.18384853}
+  - {x: -4.0834236, y: -0.1, z: 0.01615148}
+  - {x: -4.0834236, y: 0.1, z: -0.18384853}
+  - {x: -4.0834236, y: 0.1, z: 0.01615148}
+  - {x: -4.0834236, y: 0.1, z: 0.01615148}
+  - {x: 0.8178947, y: 0.1, z: 0.01615148}
+  - {x: -4.0834236, y: 0.1, z: -0.18384853}
+  - {x: 0.8178947, y: 0.1, z: -0.18384853}
+  - {x: -4.0834236, y: -0.1, z: -0.18384853}
+  - {x: 0.8178947, y: -0.1, z: -0.18384853}
+  - {x: -4.0834236, y: -0.1, z: 0.01615148}
+  - {x: 0.8178947, y: -0.1, z: 0.01615148}
   m_Textures0:
-  - {x: 3.2655292, y: 0.79999995}
+  - {x: 4.9013186, y: 0.79999995}
   - {x: 0, y: 0.79999995}
-  - {x: 3.2655292, y: 1}
+  - {x: 4.9013186, y: 1}
   - {x: 0, y: 1}
   - {x: 0.20000002, y: 0.79999995}
   - {x: 0, y: 0.79999995}
   - {x: 0.20000002, y: 1}
   - {x: 0, y: 1}
-  - {x: 3.2655292, y: 0.79999995}
+  - {x: 4.9013186, y: 0.79999995}
   - {x: 0, y: 0.79999995}
-  - {x: 3.2655292, y: 1}
+  - {x: 4.9013186, y: 1}
   - {x: 0, y: 1}
   - {x: 0.20000002, y: 0.79999995}
   - {x: 0, y: 0.79999995}
   - {x: 0.20000002, y: 1}
   - {x: 0, y: 1}
   - {x: 0, y: 1}
-  - {x: 3.2655292, y: 1}
+  - {x: 4.9013186, y: 1}
   - {x: 0, y: 0.79999995}
-  - {x: 3.2655292, y: 0.79999995}
-  - {x: 3.2655292, y: 0.79999995}
+  - {x: 4.9013186, y: 0.79999995}
+  - {x: 4.9013186, y: 0.79999995}
   - {x: 0, y: 0.79999995}
-  - {x: 3.2655292, y: 1}
+  - {x: 4.9013186, y: 1}
   - {x: 0, y: 1}
   m_Textures2: []
   m_Textures3: []
@@ -6340,7 +6340,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 1959710767}
-  m_VersionIndex: 7894
+  m_VersionIndex: 8719
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -6415,7 +6415,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 798161034}
 --- !u!33 &511808685
@@ -6854,6 +6854,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 516971325}
   m_CullTransparentMesh: 1
+--- !u!1 &524615223
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 524615224}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &524615224
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 524615223}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.109, z: 0.989}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1490602693}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &530339272
 GameObject:
   m_ObjectHideFlags: 0
@@ -6883,6 +6914,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ee40ab593cddb94fa6d9503e89f56fa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager_Pop
+  coinCountText: {fileID: 1904026289}
 --- !u!4 &530339274
 Transform:
   m_ObjectHideFlags: 0
@@ -7472,7 +7504,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 346550353}
 --- !u!33 &627866553
@@ -8104,6 +8136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37d93902019d16f45b37e83c965d2d5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextManager
+  coinCount: 0
   coinCountText: {fileID: 1904026289}
 --- !u!4 &725357670
 Transform:
@@ -8837,7 +8870,7 @@ Transform:
   m_GameObject: {fileID: 862419492}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.70710576, z: -0, w: 0.70710784}
-  m_LocalPosition: {x: -1.6420002, y: 1.439, z: -0.333}
+  m_LocalPosition: {x: -2.455, y: 1.439, z: -0.333}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11358,7 +11391,7 @@ Transform:
   m_GameObject: {fileID: 1166001670}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.70710576, z: -0, w: 0.70710784}
-  m_LocalPosition: {x: 1.8579998, y: 1.439, z: -0.349}
+  m_LocalPosition: {x: 2.592, y: 1.439, z: -0.349}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11945,7 +11978,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1365028852
 Transform:
   m_ObjectHideFlags: 0
@@ -13202,6 +13235,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPowerUps
   magnet: {fileID: 961625445}
+--- !u!114 &1490602702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1490602685}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28e01e4eeebdaeb459913abe9bce60df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinDropper
+  interact: {fileID: 737103489712075840, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  gameManager_Pop: {fileID: 530339273}
+  coinPrefab: {fileID: 8026032431388120922, guid: 9ec9bc2033b19a94eb81f10a796ee14f, type: 3}
+  dropPoint: {fileID: 524615223}
 --- !u!1001 &1632991827
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13560,7 +13609,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 1338210983}
 --- !u!33 &1728942396
@@ -13917,7 +13966,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 1675373789}
 --- !u!33 &1738530044
@@ -14228,7 +14277,7 @@ Transform:
   m_GameObject: {fileID: 1738530042}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.0083733, y: 2.2510188, z: 2.3512602}
+  m_LocalPosition: {x: -2.7583733, y: 2.2510188, z: 2.3512602}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14635,10 +14684,16 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3605058326785115725, guid: dbfda136926e30f4a94b3507b9f7d6d7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 961625446}
+    - targetCorrespondingSourceObject: {fileID: 3605058326785115725, guid: dbfda136926e30f4a94b3507b9f7d6d7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 524615224}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4005160373617238780, guid: dbfda136926e30f4a94b3507b9f7d6d7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1490602694}
+    - targetCorrespondingSourceObject: {fileID: 4005160373617238780, guid: dbfda136926e30f4a94b3507b9f7d6d7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1490602702}
   m_SourcePrefab: {fileID: 100100000, guid: dbfda136926e30f4a94b3507b9f7d6d7, type: 3}
 --- !u!43 &1959710767
 Mesh:
@@ -14657,8 +14712,8 @@ Mesh:
     firstVertex: 0
     vertexCount: 24
     localAABB:
-      m_Center: {x: -1.6327646, y: 0, z: -0.08384852}
-      m_Extent: {x: 1.6327646, y: 0.1, z: 0.10000001}
+      m_Center: {x: -1.6327645, y: 0, z: -0.08384852}
+      m_Extent: {x: 2.4506593, y: 0.1, z: 0.10000001}
   m_Shapes:
     vertices: []
     shapes: []
@@ -14701,10 +14756,6 @@ Mesh:
       format: 0
       dimension: 2
     - stream: 0
-      offset: 48
-      format: 0
-      dimension: 2
-    - stream: 0
       offset: 0
       format: 0
       dimension: 0
@@ -14736,8 +14787,12 @@ Mesh:
       offset: 0
       format: 0
       dimension: 0
-    m_DataSize: 1344
-    _typelessdata: 6efe50c0cdccccbd1c50843c00000000000000000000803f000080bf0000000000000000000080bf6efe5040cccc4c3f10d8a33c130c363e00000000cdccccbd1c50843c00000000000000000000803f000080bf0000000000000000000080bf00000000cccc4c3f1b467b3f130c363e6efe50c0cdcccc3d1c50843c00000000000000000000803f000080bf0000000000000000000080bf6efe50400000803f0bd7a33cca59723e00000000cdcccc3d1c50843c00000000000000000000803f000080bf0000000000000000000080bf000000000000803f13467b3fca59723e00000000cdccccbd1c50843c0000803f000000000000000000000000000000000000803f000080bfcecc4c3ecccc4c3f0cd7a33cec32d43e00000000cdccccbdca423cbe0000803f000000000000000000000000000000000000803f000080bf00000000cccc4c3f3691a13dec32d43e00000000cdcccc3d1c50843c0000803f000000000000000000000000000000000000803f000080bfcecc4c3e0000803f0bd7a33cc559f23e00000000cdcccc3dca423cbe0000803f000000000000000000000000000000000000803f000080bf000000000000803f3691a13dc559f23e00000000cdccccbdca423cbe0000000000000000000080bf0000803f0000000000000000000080bf6efe5040cccc4c3f10d8a33c556a833e6efe50c0cdccccbdca423cbe0000000000000000000080bf0000803f0000000000000000000080bf00000000cccc4c3f1b467b3f556a833e00000000cdcccc3dca423cbe0000000000000000000080bf0000803f0000000000000000000080bf6efe50400000803f0bd7a33c3191a13e6efe50c0cdcccc3dca423cbe0000000000000000000080bf0000803f0000000000000000000080bf000000000000803f13467b3f3191a13e6efe50c0cdccccbdca423cbe000080bf00000000000000000000000000000000000080bf000080bfcecc4c3ecccc4c3f0cd7a33ca2ceab3e6efe50c0cdccccbd1c50843c000080bf00000000000000000000000000000000000080bf000080bf00000000cccc4c3f3691a13da2ceab3e6efe50c0cdcccc3dca423cbe000080bf00000000000000000000000000000000000080bf000080bfcecc4c3e0000803f0bd7a33c7bf5c93e6efe50c0cdcccc3d1c50843c000080bf00000000000000000000000000000000000080bf000080bf000000000000803f3691a13d7bf5c93e6efe50c0cdcccc3d1c50843c000000000000803f000000000000803f0000000000000000000080bf000000000000803f13467b3f3191a13d00000000cdcccc3d1c50843c000000000000803f000000000000803f0000000000000000000080bf6efe50400000803f0bd7a33c3191a13d6efe50c0cdcccc3dca423cbe000000000000803f000000000000803f0000000000000000000080bf00000000cccc4c3f1b467b3f0bd7a33c00000000cdcccc3dca423cbe000000000000803f000000000000803f0000000000000000000080bf6efe5040cccc4c3f10d8a33c0bd7a33c6efe50c0cdccccbdca423cbe00000000000080bf00000000000080bf0000000000000000000080bf6efe5040cccc4c3f10d8a33cf486ca3d00000000cdccccbdca423cbe00000000000080bf00000000000080bf0000000000000000000080bf00000000cccc4c3f1b467b3ff486ca3d6efe50c0cdccccbd1c50843c00000000000080bf00000000000080bf0000000000000000000080bf6efe50400000803f0bd7a33c3191213e00000000cdccccbd1c50843c00000000000080bf00000000000080bf0000000000000000000080bf000000000000803f13467b3f3191213e
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 1152
+    _typelessdata: 68ab82c0cdccccbd1c50843c00000000000000000000803f000080bf0000000000000000000080bf9ad79c40cccc4c3f8c61513fcdccccbd1c50843c00000000000000000000803f000080bf0000000000000000000080bf00000000cccc4c3f68ab82c0cdcccc3d1c50843c00000000000000000000803f000080bf0000000000000000000080bf9ad79c400000803f8c61513fcdcccc3d1c50843c00000000000000000000803f000080bf0000000000000000000080bf000000000000803f8c61513fcdccccbd1c50843c0000803f000000000000000000000000000000000000803f000080bfcecc4c3ecccc4c3f8c61513fcdccccbdca423cbe0000803f000000000000000000000000000000000000803f000080bf00000000cccc4c3f8c61513fcdcccc3d1c50843c0000803f000000000000000000000000000000000000803f000080bfcecc4c3e0000803f8c61513fcdcccc3dca423cbe0000803f000000000000000000000000000000000000803f000080bf000000000000803f8c61513fcdccccbdca423cbe0000000000000000000080bf0000803f0000000000000000000080bf9ad79c40cccc4c3f68ab82c0cdccccbdca423cbe0000000000000000000080bf0000803f0000000000000000000080bf00000000cccc4c3f8c61513fcdcccc3dca423cbe0000000000000000000080bf0000803f0000000000000000000080bf9ad79c400000803f68ab82c0cdcccc3dca423cbe0000000000000000000080bf0000803f0000000000000000000080bf000000000000803f68ab82c0cdccccbdca423cbe000080bf00000000000000000000000000000000000080bf000080bfcecc4c3ecccc4c3f68ab82c0cdccccbd1c50843c000080bf00000000000000000000000000000000000080bf000080bf00000000cccc4c3f68ab82c0cdcccc3dca423cbe000080bf00000000000000000000000000000000000080bf000080bfcecc4c3e0000803f68ab82c0cdcccc3d1c50843c000080bf00000000000000000000000000000000000080bf000080bf000000000000803f68ab82c0cdcccc3d1c50843c000000000000803f000000000000803f0000000000000000000080bf000000000000803f8c61513fcdcccc3d1c50843c000000000000803f000000000000803f0000000000000000000080bf9ad79c400000803f68ab82c0cdcccc3dca423cbe000000000000803f000000000000803f0000000000000000000080bf00000000cccc4c3f8c61513fcdcccc3dca423cbe000000000000803f000000000000803f0000000000000000000080bf9ad79c40cccc4c3f68ab82c0cdccccbdca423cbe00000000000080bf00000000000080bf0000000000000000000080bf9ad79c40cccc4c3f8c61513fcdccccbdca423cbe00000000000080bf00000000000080bf0000000000000000000080bf00000000cccc4c3f68ab82c0cdccccbd1c50843c00000000000080bf00000000000080bf0000000000000000000080bf9ad79c400000803f8c61513fcdccccbd1c50843c00000000000080bf00000000000080bf0000000000000000000080bf000000000000803f
   m_CompressedMesh:
     m_Vertices:
       m_NumItems: 0
@@ -14791,8 +14846,8 @@ Mesh:
       m_BitSize: 0
     m_UVInfo: 0
   m_LocalAABB:
-    m_Center: {x: -1.6327646, y: 0, z: -0.08384852}
-    m_Extent: {x: 1.6327646, y: 0.1, z: 0.10000001}
+    m_Center: {x: -1.6327645, y: 0, z: -0.08384852}
+    m_Extent: {x: 2.4506593, y: 0.1, z: 0.10000001}
   m_MeshUsageFlags: 0
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
@@ -15190,7 +15245,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1997530279
 RectTransform:
   m_ObjectHideFlags: 0
@@ -16032,7 +16087,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 2096160830}
 --- !u!33 &2118685168
@@ -16343,7 +16398,7 @@ Transform:
   m_GameObject: {fileID: 2118685166}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.4916267, y: 2.2510188, z: 2.3512602}
+  m_LocalPosition: {x: 2.2416267, y: 2.2510188, z: 2.3512602}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16389,7 +16444,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 400516876}
 --- !u!33 &2137194124
@@ -16700,7 +16755,7 @@ Transform:
   m_GameObject: {fileID: 2137194122}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.0083733, y: 2.2510188, z: -0.3987398}
+  m_LocalPosition: {x: -2.7583733, y: 2.2510188, z: -0.3987398}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16851,6 +16906,34 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 4.909315
+      objectReference: {fileID: 0}
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.057100058
+      objectReference: {fileID: 0}
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.1868999
+      objectReference: {fileID: 0}
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.97134995
+      objectReference: {fileID: 0}
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.23765379
+      objectReference: {fileID: 0}
+    - target: {fileID: 4473743634298197939, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 27.496
+      objectReference: {fileID: 0}
     - target: {fileID: 5498971634271104906, guid: 67e71dd8a0b5f7346b8f8ba71c50d48f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647

@@ -4,7 +4,7 @@ using UnityEngine;
 public class GoalManager : MonoBehaviour
 {
     [SerializeField] private GameObject ballonCollector;
-    [SerializeField] private TextManager textManager;
+    [SerializeField] private GameManager_Pop textManager;
     [SerializeField] private int ballonCollectorCost = 10;
     [SerializeField] private GameObject goalUI;
     private bool ballonCollectorPurchased = false;
@@ -12,12 +12,12 @@ public class GoalManager : MonoBehaviour
 
     private void OnEnable()
     {
-        TextManager.OnCoinCollected += TextManager_OnCoinCollected;
+        GameManager_Pop.OnCoinCollected += TextManager_OnCoinCollected;
     }
 
     private void OnDisable()
     {
-        TextManager.OnCoinCollected += TextManager_OnCoinCollected;
+        GameManager_Pop.OnCoinCollected += TextManager_OnCoinCollected;
     }
 
     private void TextManager_OnCoinCollected(int count)
