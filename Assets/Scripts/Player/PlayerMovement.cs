@@ -1,9 +1,12 @@
+using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 [SelectionBase]
 public class PlayerMovement : MonoBehaviour
 {
+    public static PlayerMovement instance = null;
+
     [SerializeField] private CharacterController characterController;
     [SerializeField] private float walkSpeed = 5;
     [SerializeField] private float sprintSpeed = 8;
@@ -21,6 +24,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Start()
     {
+        instance = this;
         inputActions = new();
         inputActions.Player.Enable();
         inputActions.Player.Jump.performed += Jump_performed;
@@ -37,6 +41,14 @@ public class PlayerMovement : MonoBehaviour
         {
             jumpBufferCounter = jumpBufferDuration;
         }
+    }
+
+    public void teleportMeHere(Transform toPlaceAndRot)
+    {
+        characterController.enabled = false;
+        transform.position = toPlaceAndRot.position;
+        transform.rotation = toPlaceAndRot.rotation;
+        characterController.enabled = true;
     }
 
     private void Update()
@@ -75,7 +87,6 @@ public class PlayerMovement : MonoBehaviour
         {
             currentSpeed = inputActions.Player.Sprint.inProgress ? sprintSpeed : walkSpeed;
         }
-
 
         characterController.Move(moveDirection * currentSpeed * Time.deltaTime);
 

@@ -1,11 +1,13 @@
+using System.Reflection.PortableExecutable;
 using UnityEngine;
 using UnityEngine.Animations;
 using UnityEngine.SceneManagement;
 
-public class Orb : MonoBehaviour , IInteractable
+public class Portal : MonoBehaviour , IInteractable
 {
     private bool allowInteraction = true; 
     [SerializeField] private GameObject highlightObject;
+    [SerializeField] private Transform teleportHereInstead;
 
     [SerializeField] private string sceneOrURL;
 
@@ -34,7 +36,10 @@ public class Orb : MonoBehaviour , IInteractable
 
         Clear();
         allowInteraction = false;
-        if(sceneOrURL.Contains("https"))
+        if(teleportHereInstead != null)
+        {
+            PlayerMovement.instance.teleportMeHere(teleportHereInstead);
+        } else if(sceneOrURL.Contains("https"))
         {
             Debug.Log("opening URL: " + sceneOrURL);
             OpenLink(sceneOrURL);
