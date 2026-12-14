@@ -420,7 +420,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &119210963
 Transform:
@@ -615,7 +615,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &148015940
 Transform:
@@ -730,6 +730,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (6)
@@ -741,6 +745,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1200,7 +1208,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &453974242
 Transform:
@@ -1440,6 +1448,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (3)
@@ -1451,6 +1463,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1701,6 +1717,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (2)
@@ -1712,6 +1732,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2267,7 +2291,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &770377779
 Transform:
@@ -2881,6 +2905,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: beverly-hills-meeting-room
       objectReference: {fileID: 0}
+    - target: {fileID: -7223391634155809660, guid: de3cbfa652eb44b23a76b8f826aca433, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5547438064328887541, guid: de3cbfa652eb44b23a76b8f826aca433, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6026801143251648600, guid: de3cbfa652eb44b23a76b8f826aca433, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -2966,7 +2998,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &850750453
 Transform:
@@ -3184,7 +3216,7 @@ Transform:
   m_GameObject: {fileID: 852551935}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.178, y: -3.28, z: -70.647}
+  m_LocalPosition: {x: 3.5279999, y: -3.09, z: -62.817005}
   m_LocalScale: {x: 6, y: 2.673219, z: 0.1786}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3362,6 +3394,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (1)
@@ -3373,6 +3409,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3819,7 +3859,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &993632372
 Transform:
@@ -4719,6 +4759,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (5)
@@ -4730,6 +4774,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5199,6 +5247,10 @@ PrefabInstance:
     - target: {fileID: 594742953328694939, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_Name
       value: MigrateWorld
+      objectReference: {fileID: 0}
+    - target: {fileID: 594742953328694939, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 628600981920367390, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -7963,6 +8015,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (7)
@@ -7974,6 +8030,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8035,15 +8095,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalScale.x
-      value: 3
+      value: 2.5
       objectReference: {fileID: 0}
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalScale.y
-      value: 3
+      value: 2.5
       objectReference: {fileID: 0}
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3
+      value: 2.5
       objectReference: {fileID: 0}
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8051,7 +8111,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.4
+      value: -4.55
       objectReference: {fileID: 0}
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -8084,6 +8144,18 @@ PrefabInstance:
     - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -5220879101658558413, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4262961507440678979, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.19
+      objectReference: {fileID: 0}
+    - target: {fileID: -4262961507440678979, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 12.94
       objectReference: {fileID: 0}
     - target: {fileID: 2677039895590584631, guid: 8ba995311faa04c329047912548c9f0d, type: 3}
       propertyPath: m_Name
@@ -8214,6 +8286,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (8)
@@ -8225,6 +8301,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9327,7 +9407,7 @@ Transform:
   m_GameObject: {fileID: 1756309568}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.38, y: -3.44, z: -69.03}
+  m_LocalPosition: {x: 2.73, y: -3.25, z: -61.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9352,7 +9432,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!114 &1765903303
 MonoBehaviour:
@@ -9796,7 +9876,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7629677158357137741, guid: e87c152878b54aa4e84ab18df46e58b5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -21.56
+      value: -31.7
       objectReference: {fileID: 0}
     - target: {fileID: 7629677158357137741, guid: e87c152878b54aa4e84ab18df46e58b5, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10314,6 +10394,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light (4)
@@ -10325,6 +10409,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10393,7 +10481,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1934314248
 Transform:
@@ -10630,7 +10718,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &1992903405
 Transform:
@@ -10641,9 +10729,9 @@ Transform:
   m_GameObject: {fileID: 1992903404}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 104.86, y: -4.74, z: -333.26}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: -2.05, y: -24.1, z: -33}
+  m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 850750453}
   - {fileID: 453974242}
@@ -10744,7 +10832,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!224 &2083196316
 RectTransform:
@@ -11960,6 +12048,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 43013381308870399, guid: c7a9c91a5cb15b54bbe0edafadba6ec9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5601077787651751694, guid: c7a9c91a5cb15b54bbe0edafadba6ec9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6973587098019621240, guid: c7a9c91a5cb15b54bbe0edafadba6ec9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -12004,6 +12100,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: horizon-hills
       objectReference: {fileID: 0}
+    - target: {fileID: 7749841909497246658, guid: c7a9c91a5cb15b54bbe0edafadba6ec9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8402304128383782835, guid: c7a9c91a5cb15b54bbe0edafadba6ec9, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12025,6 +12129,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.050000012
       objectReference: {fileID: 0}
+    - target: {fileID: 3985921420181674285, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_AdditionalLightsShadowResolutionTier
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4248545001851487083, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_Name
       value: ceiling-light
@@ -12036,6 +12144,10 @@ PrefabInstance:
     - target: {fileID: 5929331373899366353, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0.050000012
+      objectReference: {fileID: 0}
+    - target: {fileID: 7486769095964431293, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8793032819903308075, guid: 0572e35377bd6c44088c737f43ec16cd, type: 3}
       propertyPath: m_LocalPosition.x
