@@ -321,7 +321,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Portal
   highlightObject: {fileID: 1717964998603649145}
   teleportHereInstead: {fileID: 0}
-  sceneOrURL: https://itch.io/c/8560000/hometeam-sep-2019-may-2025-era-of-devpodsgg-games
+  sceneOrURL: https://itch.io/c/8564198/gamkedo-club-jun-2016-oct-2029-era-of-devpodsgg-games
 --- !u!65 &7841523953603090392
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -395,6 +395,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 1510968881700722185, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2947727221115965163, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -415,6 +419,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 6874149085452734926, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6874711283594418801, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -422,6 +430,10 @@ PrefabInstance:
     - target: {fileID: 6889389147508252209, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6889389147508252209, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7513058152274535671, guid: 62f211fe25a50734aaffa6bf41632c4a, type: 3}
       propertyPath: m_Name
