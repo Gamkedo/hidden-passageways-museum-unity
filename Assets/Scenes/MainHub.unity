@@ -404,6 +404,32 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 32236308}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &92259423 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1960243073995735556, guid: ffe6f5f0365a1434dbf36be5bb66a85a, type: 3}
+  m_PrefabInstance: {fileID: 2137395140}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &92259425
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 92259423}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 12.869942, y: 3.8241615, z: 3.943656}
+  m_Center: {x: 0.005168915, y: 1.8015957, z: 0.09883928}
 --- !u!1001 &106509177
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1535,7 +1561,7 @@ Light:
   serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 2
+  m_Intensity: 0.5
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1578,7 +1604,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 11469
+  m_ColorTemperature: 4595
   m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -17414,7 +17440,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -1960243073995735556, guid: ffe6f5f0365a1434dbf36be5bb66a85a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 92259425}
   m_SourcePrefab: {fileID: -9137962142385034750, guid: ffe6f5f0365a1434dbf36be5bb66a85a, type: 3}
 --- !u!1001 &2139154554
 PrefabInstance:
