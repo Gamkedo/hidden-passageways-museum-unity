@@ -9,7 +9,7 @@ public class Portal : MonoBehaviour , IInteractable
     [SerializeField] private GameObject highlightObject;
     [SerializeField] private Transform teleportHereInstead;
 
-    [SerializeField] private string sceneOrURL;
+    public string sceneOrURL;
 
     private void Start()
     {
