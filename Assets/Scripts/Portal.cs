@@ -1,3 +1,5 @@
+using System;
+using System.Runtime.InteropServices;
 using System.Reflection.PortableExecutable;
 using UnityEngine;
 using UnityEngine.Animations;
@@ -5,11 +7,18 @@ using UnityEngine.SceneManagement;
 
 public class Portal : MonoBehaviour , IInteractable
 {
+    public bool sameFrame = false;
+
     private bool allowInteraction = true; 
     [SerializeField] private GameObject highlightObject;
     [SerializeField] private Transform teleportHereInstead;
 
     public string sceneOrURL;
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+    [DllImport("__Internal")]
+    private static extern void SameFrameOpen(string url);
+#endif
 
     private void Start()
     {
@@ -50,6 +59,16 @@ public class Portal : MonoBehaviour , IInteractable
     }
 
 	public void OpenLink(string URL) {
+#if UNITY_WEBGL && !UNITY_EDITOR
+        if(sameFrame) {
+            // may as well force it, will only ever be for this
+            URL = "https://html.itch.zone/html/21735953/index.html?v="+DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+            SameFrameOpen(URL);
+        } else {
+            Application.OpenURL(URL);
+        }
+#else
 		Application.OpenURL(URL);
+#endif
 	}  
 }
