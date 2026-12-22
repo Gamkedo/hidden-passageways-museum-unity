@@ -5201,7 +5201,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 770377778}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -16706,11 +16706,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8043282351064391614, guid: 85ddc0145e8354e7796f52d1cef2fb43, type: 3}
       propertyPath: sameFrame
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8043282351064391614, guid: 85ddc0145e8354e7796f52d1cef2fb43, type: 3}
       propertyPath: sceneOrURL
-      value: code will autofill https
+      value: https://devpods.itch.io/hidden-passageways-museum
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
