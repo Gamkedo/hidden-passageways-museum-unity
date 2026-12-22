@@ -14,10 +14,10 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
-  m_Fog: 0
-  m_FogColor: {r: 1, g: 0.9960785, b: 0.882353, a: 1}
-  m_FogMode: 1
-  m_FogDensity: 0.003
+  m_Fog: 1
+  m_FogColor: {r: 0.8509804, g: 0.654902, b: 0.6117647, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.036
   m_LinearFogStart: 30
   m_LinearFogEnd: 50
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
@@ -1718,15 +1718,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2864459197262550478, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: m_BackGroundColor.b
-      value: 0.8820755
+      value: 0.6117647
       objectReference: {fileID: 0}
     - target: {fileID: 2864459197262550478, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: m_BackGroundColor.g
-      value: 0.996736
+      value: 0.654902
       objectReference: {fileID: 0}
     - target: {fileID: 2864459197262550478, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: m_BackGroundColor.r
-      value: 1
+      value: 0.8509804
       objectReference: {fileID: 0}
     - target: {fileID: 5355803544114290422, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: m_Name
@@ -4816,7 +4816,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 607698503}
+  m_Mesh: {fileID: 74294457}
 --- !u!33 &1370799788
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -9287,7 +9287,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.9411765, b: 0.8627451, a: 1}
   m_Intensity: 2
   m_Range: 10
   m_SpotAngle: 30
