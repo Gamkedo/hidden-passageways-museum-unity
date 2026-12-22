@@ -17,7 +17,7 @@ public class Portal : MonoBehaviour , IInteractable
 
 #if UNITY_WEBGL && !UNITY_EDITOR
     [DllImport("__Internal")]
-    private static extern void SameFrameOpen(string url);
+    private static extern void SameFrameOpen();
 #endif
 
     private void Start()
@@ -61,9 +61,7 @@ public class Portal : MonoBehaviour , IInteractable
 	public void OpenLink(string URL) {
 #if UNITY_WEBGL && !UNITY_EDITOR
         if(sameFrame) {
-            // may as well force it, will only ever be for this
-            URL = "https://html.itch.zone/html/21735953/index.html?v="+DateTimeOffset.UtcNow.ToUnixTimeSeconds();
-            SameFrameOpen(URL);
+            SameFrameOpen();
         } else {
             Application.OpenURL(URL);
         }
