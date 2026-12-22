@@ -1,5 +1,5 @@
 mergeInto(LibraryManager.library, {
-  SameFrameOpen: function (url) {
-    window.location.href = url;
+  SameFrameOpen: function () {
+    window.location.href = "../index.html?v="+Date.now();
   }
 });
