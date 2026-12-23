@@ -3692,11 +3692,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: b86a885521f6649df85cbfffd841cb4b, type: 2}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2
+      value: -10.56
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.6
+      value: -4.49
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7521,7 +7521,7 @@ GameObject:
   - component: {fileID: 961416881}
   - component: {fileID: 961416880}
   m_Layer: 0
-  m_Name: Hotel foundation (1)
+  m_Name: Logo building foundatino
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7614,8 +7614,8 @@ Transform:
   m_GameObject: {fileID: 961416879}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -21.9002, y: -8.8, z: 35.88}
-  m_LocalScale: {x: 33.215443, y: 8.774, z: 69.39075}
+  m_LocalPosition: {x: -22.2841, y: -8.8, z: 35.7011}
+  m_LocalScale: {x: 32.448166, y: 8.774, z: 69.75158}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -10633,12 +10633,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 283166005838965407, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 283166005838965407, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: a00ad5e9bf1abdd4fb35f7d5f9d72882, type: 2}
+      objectReference: {fileID: 2100000, guid: a81ebe90034564ee5b24b002776c95ed, type: 2}
     - target: {fileID: 346066764215609944, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0601904
@@ -14591,6 +14591,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Portal Button (Cyber City Rooftops)
       objectReference: {fileID: 0}
+    - target: {fileID: 2258337309165194380, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4137653840746826824, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -16369,6 +16373,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: 'Portal Button (Game: Artillery Rampage)'
       objectReference: {fileID: 0}
+    - target: {fileID: 2258337309165194380, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4208612414770636785, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_text
       value: Open in New Tab
@@ -17459,11 +17467,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 18ba91df7117b4d35933603f532806a2, type: 2}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -8.56
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.6
+      value: -4.49
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.z
@@ -19683,11 +19691,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 12a0becaf72be484faeab8faa16df691, type: 2}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4
+      value: -12.56
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.6
+      value: -4.49
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.z
