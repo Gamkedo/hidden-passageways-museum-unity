@@ -2310,13 +2310,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.23386395, y: -0.7723572, z: 0.10092821, w: -0.5818811}
+  m_LocalRotation: {x: -0.24194598, y: -0.7172772, z: 0.07962961, w: -0.64856356}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 25.345, y: -250.448, z: 15.65}
+  m_LocalEulerAnglesHint: {x: 25.345, y: -260.7, z: 15.65}
 --- !u!114 &410087042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10708,6 +10708,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 516982289260140051, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 516982289260140051, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
@@ -10734,6 +10738,10 @@ PrefabInstance:
     - target: {fileID: 628600981920367390, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 652640484145807412, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 652640484145807412, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -13075,6 +13083,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 8113334977741552157, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_FontData.m_FontStyle
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8116593412782734131, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.1408
@@ -13148,6 +13160,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 8232294385107523306, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8232294385107523306, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 917d098bb9b5144df8a8c9870471024c, type: 2}
@@ -13186,6 +13202,10 @@ PrefabInstance:
     - target: {fileID: 8348566764231934106, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8416983056752983651, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8432285813632403288, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_Enabled
@@ -22426,6 +22446,18 @@ PrefabInstance:
       propertyPath: mouseSensitivity
       value: 0.2
       objectReference: {fileID: 0}
+    - target: {fileID: 210020715901198690, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417530087719563060, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2213080995370903962, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4244038224757311753, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: interactionDistance
       value: 2
@@ -22433,6 +22465,14 @@ PrefabInstance:
     - target: {fileID: 5355803544114290422, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: m_Name
       value: Player with UI
+      objectReference: {fileID: 0}
+    - target: {fileID: 5355803544114290422, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6108483856038915664, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6614558072520131694, guid: f845a6fe3fed54114b7107e87885874a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -22584,6 +22624,10 @@ PrefabInstance:
     - target: {fileID: 3753881201289406707, guid: 5fa6c30a158951b49a4bacd54ec22f1b, type: 3}
       propertyPath: m_Name
       value: DevPods-Sign
+      objectReference: {fileID: 0}
+    - target: {fileID: 3753881201289406707, guid: 5fa6c30a158951b49a4bacd54ec22f1b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8428584439316745537, guid: 5fa6c30a158951b49a4bacd54ec22f1b, type: 3}
       propertyPath: m_LocalPosition.x
