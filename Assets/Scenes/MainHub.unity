@@ -1211,7 +1211,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 138263881}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -1269,12 +1269,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 138263881}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16.5404, y: -8.8, z: 58.3827}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 45.41114, y: 1.8000097, z: 72.573654}
   m_LocalScale: {x: 44.336517, y: 51.456, z: 34.618607}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1534609042}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &148015939
 GameObject:
@@ -5030,7 +5030,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 725188733}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -5088,12 +5088,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 725188733}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -21.919, y: -8.8, z: 80.3918}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 6.9517403, y: 1.8000097, z: 94.58275}
   m_LocalScale: {x: 32.45481, y: 51.456, z: 19.150656}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1534609042}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &743694791
 GameObject:
@@ -10631,6 +10631,14 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 2147483647
       objectReference: {fileID: 0}
+    - target: {fileID: 283166005838965407, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 283166005838965407, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a00ad5e9bf1abdd4fb35f7d5f9d72882, type: 2}
     - target: {fileID: 346066764215609944, guid: 79a47823af7074d27bbb1d16978acbc3, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0601904
@@ -15840,6 +15848,8 @@ Transform:
   - {fileID: 2094919864}
   - {fileID: 1438255230}
   - {fileID: 1390356533}
+  - {fileID: 725188737}
+  - {fileID: 138263885}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1558077382
@@ -23260,8 +23270,6 @@ SceneRoots:
   - {fileID: 545149482}
   - {fileID: 522776257}
   - {fileID: 961416883}
-  - {fileID: 725188737}
-  - {fileID: 138263885}
   - {fileID: 1534609042}
   - {fileID: 1837075344}
   - {fileID: 326370579}
