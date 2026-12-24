@@ -50,11 +50,11 @@ MonoBehaviour:
     m_Values:
     - position: {x: -1, y: -1, z: -1}
       index: 0
-      probeCount: 12288
+      probeCount: 11968
       minSubdiv: 0
       indexChunkCount: 91
       shChunkCount: 2
-      bricksCount: 192
+      bricksCount: 187
       indirectionEntryInfo:
       - positionInBricks: {x: -27, y: -27, z: -27}
         minSubdiv: 0
@@ -106,11 +106,11 @@ MonoBehaviour:
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: -1, z: -1}
       index: 1
-      probeCount: 12416
+      probeCount: 13888
       minSubdiv: 0
       indexChunkCount: 91
       shChunkCount: 2
-      bricksCount: 194
+      bricksCount: 217
       indirectionEntryInfo:
       - positionInBricks: {x: 0, y: -27, z: -27}
         minSubdiv: 0
@@ -134,11 +134,11 @@ MonoBehaviour:
         hasOnlyBiggerBricks: 0
     - position: {x: 0, y: 0, z: -1}
       index: 4
-      probeCount: 17088
+      probeCount: 17344
       minSubdiv: 0
       indexChunkCount: 91
       shChunkCount: 3
-      bricksCount: 267
+      bricksCount: 271
       indirectionEntryInfo:
       - positionInBricks: {x: 0, y: 0, z: -27}
         minSubdiv: 0
@@ -191,7 +191,7 @@ MonoBehaviour:
     m_Keys:
     - Default
     m_Values:
-    - sceneHash: -644857412
+    - sceneHash: -2040135042
       cellDataAsset:
         m_AssetGUID: 44afced2a6ea20e4d99b7445512dbef4
         m_StreamableAssetPath: APVStreamingAssets\188329371c742f642be773f85a9fa83d\44afced2a6ea20e4d99b7445512dbef4.bytes
@@ -272,20 +272,20 @@ MonoBehaviour:
       m_Keys: 0000000009000000030000000c000000010000000a000000040000000d000000
       m_Values:
       - offset: 0
-        elementCount: 192
+        elementCount: 187
+      - offset: 2992
+        elementCount: 5
       - offset: 3072
-        elementCount: 5
-      - offset: 3152
         elementCount: 317
-      - offset: 8224
+      - offset: 8144
         elementCount: 8
-      - offset: 8352
-        elementCount: 194
-      - offset: 11456
+      - offset: 8272
+        elementCount: 217
+      - offset: 11744
         elementCount: 5
-      - offset: 11536
-        elementCount: 267
-      - offset: 15808
+      - offset: 11824
+        elementCount: 271
+      - offset: 16160
         elementCount: 8
     m_Asset: {fileID: 4900000, guid: 6ce68b7e23e7dfa46908133041fdbc51, type: 3}
   cellSupportDataAsset:
