@@ -16,6 +16,11 @@ public class Bulb : MonoBehaviour
         EndSwitch.OnEndSwitchInteract += EndSwitch_OnEndSwitchInteract;
     }
 
+    public bool IsBulbOn()
+    {
+        return isBulbOn;
+    }
+
     private void EndSwitch_OnEndSwitchInteract()
     {
         if (isBulbOn)
