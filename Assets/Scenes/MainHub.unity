@@ -9270,6 +9270,10 @@ PrefabInstance:
       value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4634301866190270935, guid: 823441572ca6ea845882f66d869e6701, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4634301866190270935, guid: 823441572ca6ea845882f66d869e6701, type: 3}
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: a0ee23fcbabeed146b3c9d023f6b5bc5, type: 3}
@@ -24011,6 +24015,10 @@ PrefabInstance:
     - target: {fileID: 1878648438693912277, guid: 823441572ca6ea845882f66d869e6701, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 4634301866190270935, guid: 823441572ca6ea845882f66d869e6701, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5623224835307303304, guid: 823441572ca6ea845882f66d869e6701, type: 3}
       propertyPath: m_StaticEditorFlags
