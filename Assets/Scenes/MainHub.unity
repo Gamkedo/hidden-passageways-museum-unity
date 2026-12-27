@@ -4537,6 +4537,126 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 585628370}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &591140466
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1992903405}
+    m_Modifications:
+    - target: {fileID: 1329705501920936133, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2e381025fcc8147af963cbf84e45e8af, type: 2}
+    - target: {fileID: 2258337309165194380, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_Name
+      value: Portal Button (Q1 Video)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4137653840746826824, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2e381025fcc8147af963cbf84e45e8af, type: 2}
+    - target: {fileID: 4208612414770636785, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_text
+      value: Open in New Tab
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4285715
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.4285715
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.4285715
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.4699993
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.199
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.38268343
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.92387956
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -135
+      objectReference: {fileID: 0}
+    - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663586034052371459, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: sceneName
+      value: https://itch.io/queue/c/188585/devpodsgg-games?game_id=3515161
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663586034052371459, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: sceneIndex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7663586034052371459, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: sceneOrURL
+      value: https://youtu.be/WBoeWfvMClU
+      objectReference: {fileID: 0}
+    - target: {fileID: 7993065437499006117, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_text
+      value: 'LAGameDevs 2015 Video
+
+        Clips from our meetings'
+      objectReference: {fileID: 0}
+    - target: {fileID: 8535080148894448456, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      propertyPath: m_Radius
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8250053173030356727, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3283355757031695646, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3036838957260021017, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3849821372272451238, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+  m_SourcePrefab: {fileID: 100100000, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+--- !u!4 &591140467 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
+  m_PrefabInstance: {fileID: 591140466}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &606331274
 GameObject:
   m_ObjectHideFlags: 0
@@ -21362,6 +21482,7 @@ Transform:
   - {fileID: 770377779}
   - {fileID: 1765903308}
   - {fileID: 2060379535}
+  - {fileID: 591140467}
   - {fileID: 1740053846}
   - {fileID: 975930795}
   - {fileID: 1787368727}
@@ -21876,7 +21997,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.96
+      value: -5.47
       objectReference: {fileID: 0}
     - target: {fileID: 5125781407322801204, guid: 875f2af4ebf1336469db4fdea96474e9, type: 3}
       propertyPath: m_LocalPosition.y
