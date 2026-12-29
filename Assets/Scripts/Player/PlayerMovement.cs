@@ -1,6 +1,7 @@
-using System.ComponentModel;
+using System.Runtime.InteropServices;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 [SelectionBase]
 public class PlayerMovement : MonoBehaviour
@@ -21,6 +22,11 @@ public class PlayerMovement : MonoBehaviour
     private float jumpBufferCounter = 0;
     private Vector3 velocity;
     InputSystem_Actions inputActions;
+
+#if UNITY_WEBGL && !UNITY_EDITOR
+    [DllImport("__Internal")]
+    private static extern void SameFrameOpen();
+#endif
 
     private void Start()
     {
@@ -53,6 +59,21 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        if(Keyboard.current.tKey.wasPressedThisFrame)
+        {
+            string mainScene = "MainHub";
+            if( SceneManager.GetActiveScene().name != mainScene)
+            {
+               SceneManager.LoadScene( mainScene );
+            } else
+            {
+#if UNITY_WEBGL && !UNITY_EDITOR
+                SameFrameOpen();
+#else
+                Debug.Log("local test, blocking opening godot version");
+#endif
+            }
+        }
         if (characterController.isGrounded)
         {
             coyoteTimeCounter = coyoteTimeDuration;
